@@ -124,3 +124,7 @@ En local, récupérez les changements : git pull origin main.
 [ ] Le fichier docker-compose.yml est présent sur ma branche main.
 
 [ ] Ma Pull Request vers le dépôt "Upstream" ne contient que les changements du README.
+
+
+GUIDE DE MAINTENANCE:
+ pour arrêter les conteneurs et nettoyer les réseaux Docker, il faut utiliser la commande docker-compose down.
